@@ -28,6 +28,16 @@ VoiceCompanion/
 
 Open `VoiceCompanion/VoiceCompanion.ino` in the Arduino IDE, select your ESP32-C3 board, and upload.
 
+## System diagram
+
+```mermaid
+graph LR
+    M["I2S microphone"] --> C["ESP32-C3<br/>VoiceCompanion firmware"]
+    C --> O["OLED character<br/>live expressions"]
+    C --> FS["LittleFS<br/>recorded ideas"]
+    C -. "hosts its own Wi-Fi hotspot" .-> P["Phone / laptop browser<br/>embedded dashboard"]
+```
+
 ## Notes
 
 - The device runs its own access point; default credentials are set in the firmware (change them before regular use).
