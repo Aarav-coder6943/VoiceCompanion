@@ -35,4 +35,4 @@ Open `VoiceCompanion/VoiceCompanion.ino` in the Arduino IDE, select your ESP32-C
 
 ---
 
-**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue — I'd love to hear it.
