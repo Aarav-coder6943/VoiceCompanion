@@ -1,4 +1,4 @@
-# idea os in my pocket — VoiceCompanion
+# VoiceCompanion
 
 A pocket-sized ESP32-C3 voice companion. Speak an idea into the device, watch the OLED character react, and review everything later on a web dashboard served directly by the board — no cloud required.
 
