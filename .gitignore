@@ -1,0 +1,11 @@
+﻿# Build artifacts
+build/
+.pio/
+*.bin
+*.elf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
